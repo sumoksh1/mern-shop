@@ -2,7 +2,7 @@
 
 A full-stack e-commerce web application built with **MongoDB, Express, React and Node.js**.
 
-**Live demo:** _frontend URL (Vercel)_ · **API:** _backend URL (Render)_
+**Live demo:** https://mern-shop-woad.vercel.app · **API:** https://mern-shop-wisd.onrender.com/api/health · **Repository:** https://github.com/sumoksh1/mern-shop
 
 ![Home page](docs/screenshot-home.png)
 
