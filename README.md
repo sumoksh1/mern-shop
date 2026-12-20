@@ -89,11 +89,11 @@ cd server
 cp .env.example .env        # then fill in MONGO_URI, JWT_SECRET, ADMIN_EMAIL, ADMIN_PASSWORD
 npm install
 npm run seed                # loads sample products and creates the admin user
-npm run dev                 # http://localhost:5000
+npm run dev                 # http://localhost:5050
 
 # 2. Frontend (new terminal)
 cd client
-cp .env.example .env        # VITE_API_URL=http://localhost:5000
+cp .env.example .env        # VITE_API_URL=http://localhost:5050
 npm install
 npm run dev                 # http://localhost:5173
 ```
